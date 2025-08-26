@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Instructions EN ENROJA1…",
+  "Type": "Element",
+  "Id": "PtCvyP32z0W5yecJ4irYJg",
+  "Reference": "TIbELW1kYE26AbWI3q631w/PtCvyP32z0W5yecJ4irYJg",
+  "ParentRef": "TIbELW1kYE26AbWI3q631w/GAUsKvv2_UmdpVnQDegD_Q",
+  "Created": "2025-07-20T13:14:41.0635472Z",
+  "Updated": "2025-07-20T13:14:41.0635472Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
